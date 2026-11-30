@@ -33,75 +33,68 @@ const CAT = "धार्मिक / आध्यात्मिक";
 const videos = [
   {
     id: 1,
-    title: "पुत्रदा एकादशी: संतान सुख और श्रीहरि की कृपा",
-    keywords: "पुत्रदा एकादशी, एकादशी व्रत, भगवान विष्णु, संतान सुख, संतान प्राप्ति, विष्णु भक्ति, सनातन धर्म, धार्मिक ज्ञान",
+    title: "Spiritual video editing with engaging visuals and subtitles for social media.",
+   keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
-    description:
-      "पुत्रदा एकादशी 🙏 संतान सुख और श्रीहरि की कृपा से जुड़ी इस पावन एकादशी का महत्व जानिए। भगवान विष्णु की भक्ति और व्रत से जुड़ी कथा व मान्यताओं को इस वीडियो में सरल रूप से समझें।",
-    youtubeId: "G1K_NyC3W_w",
-    thumb: पुत्रदाएकादशी,
+   description: "Edited spiritual content for engaging and impactful social media videos.",
+    youtubeId: "-XB-fvqrvfc",
+    // thumb: पुत्रदाएकादशी,
   },
-  {
+   {
     id: 2,
-    title: "नाग पंचमी पर दिव्य सर्प यज्ञ 🐍🔱 | सनातन परंपरा और श्रद्धा का अद्भुत संगम 🙏",
-    keywords: "नाग पंचमी, सर्प यज्ञ, नाग पूजा, नाग पंचमी पूजा, सनातन धर्म, भगवान शिव, धार्मिक ज्ञान, आध्यात्मिक वीडियो",
+    title: "Creative spiritual video editing with captivating visuals, subtitles, and engaging storytelling.",
+   keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
-    description:
-      "नाग पंचमी के पावन अवसर पर दिव्य सर्प यज्ञ 🐍🔱 और सनातन परंपरा से जुड़ी श्रद्धा व धार्मिक महत्व को जानिए। 🙏",
-    youtubeId: "fiClcigjA_o",
-    thumb: नागपंचमीपरदिव्यसर्पयज्ञ,
+   description: "Edited spiritual content for engaging and impactful social media videos.",
+    youtubeId: "yZwFfenxOHs",
+    // thumb: पुत्रदाएकादशी,
   },
-  {
+    {
     id: 3,
-    title: "🌿 हरियाली तीज 2026 | शिव-पार्वती का पावन प्रेम 🔱🙏",
-    keywords: "हरियाली तीज 2026, हरियाली तीज, शिव पार्वती, तीज व्रत, सनातन धर्म, भगवान शिव, माता पार्वती, धार्मिक ज्ञान, आध्यात्मिक वीडियो",
+    title: "Creative spiritual video editing with captivating visuals, subtitles, and engaging storytelling.",
+   keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
-    description:
-      "हरियाली तीज 2026 🌿🔱 शिव-पार्वती के पावन प्रेम, व्रत और सनातन परंपरा से जुड़े इस पर्व का धार्मिक महत्व जानिए। 🙏",
-    youtubeId: "ISAhAQZv0pU",
-    thumb: हरियालीतीज2026शिवपार्वतीकापावनप्रेम,
+   description: "Edited spiritual content for engaging and impactful social media videos.",
+    youtubeId: "MYbB4lkAg7Y",
+    // thumb: पुत्रदाएकादशी,
   },
-  {
+    {
+    id: 3,
+    title: "Creative devotional video editing with eye-catching visuals, smooth transitions, subtitles, and engaging storytelling.",
+   keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
+    category: CAT,
+   description: "Edited spiritual content for engaging and impactful social media videos.",
+    youtubeId: "QJhuKZ6xVx4",
+    // thumb: पुत्रदाएकादशी,
+  },
+   {
     id: 4,
-    title: "हरियाली अमावस्या 🌿🔱 | बाल शिव की अद्भुत भक्ति | हर हर महादेव",
-    keywords: "Katha video editing, devotional storytelling, spiritual content editing",
+    title: "Creative devotional video editing with eye-catching visuals, smooth transitions, subtitles, and engaging storytelling.",
+   keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
-    description:
-      "हरियाली अमावस्या क्यों मनाई जाती है? 🌿🌙 जानिए इस पावन पर्व का धार्मिक महत्व और इससे जुड़ा अद्भुत रहस्य। 🙏🔱 हर हर महादेव! 🚩",
-    youtubeId: "jrAK-Z01Vvc",
-    thumb: हरियालीअमावस्या,
+   description: "Edited spiritual content for engaging and impactful social media videos.",
+    youtubeId: "-ImXaOU0qOE",
+    // thumb: पुत्रदाएकादशी,
   },
-  {
-    id: 5,
-    title: "कांवड़ यात्रा का ये रहस्य जानकर चौंक जाएंगे!",
-    keywords:
-      "कांवड़ यात्रा, कांवड़ यात्रा का रहस्य, कांवड़ यात्रा महत्व, कांवड़ यात्रा क्यों की जाती है, कांवड़ यात्रा इतिहास, भगवान शिव, महादेव, हर हर महादेव, शिव भक्ति, सावन, सावन का महीना, कांवड़िया, कांवड़ यात्रा 2026, शिव भक्त, सनातन धर्म, धार्मिक जानकारी, हिंदू धर्म, शिव पूजा, गंगाजल, कांवड़ यात्रा की कहानी",
+   {
+    id: 4,
+    title: "Creative devotional video editing with eye-catching visuals, smooth transitions, subtitles, and engaging storytelling.",
+   keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
-    description:
-      "कांवड़ यात्रा सिर्फ आस्था नहीं, बल्कि भगवान शिव से जुड़ी एक अद्भुत धार्मिक परंपरा है। 🔱🙏 जानिए इसके पीछे छिपा ऐसा रहस्य, जिसे जानकर आप भी चौंक जाएंगे!",
-    youtubeId: "FbySpVRc11o",
-    thumb: कांवड़यात्राकायेरहस्यजानकरचौंकजाएंगे,
+   description: "Edited spiritual content for engaging and impactful social media videos.",
+    youtubeId: "9q1kdr3VJco",
+    // thumb: पुत्रदाएकादशी,
   },
-  {
-    id: 6,
-    title: "😱 क्यों सो जाते हैं भगवान विष्णु? जानिए देवशयनी एकादशी का रहस्य!",
-    keywords: "spiritual stories, cinematic devotional editing, religious video editing",
-    category: CAT,
-    description:
-      "देवशयनी एकादशी 🙏 भगवान विष्णु के योगनिद्रा में जाने और इस पावन एकादशी के धार्मिक महत्व व रहस्य को जानिए। 🔱🌿",
-    youtubeId: "Wo5UjtQbyxI",
-    thumb: भगवानविष्णु,
-  },
-  {
-    id: 7,
-    title: "एक बाबा जी को सोशल मीडिया क्यों चाहिए? 🤔 जानिए असली वजह!",
-    keywords: "बाबा जी, सोशल मीडिया, संत, सनातन धर्म, आध्यात्मिक ज्ञान, धार्मिक वीडियो, संतों की बातें, भक्ति, सनातन संस्कृति, धर्म प्रचार",
-    category: CAT,
-    description:
-      "एक बाबा जी को सोशल मीडिया की जरूरत क्यों पड़ती है? 🤔 इस वीडियो में जानिए सोशल मीडिया के माध्यम से आध्यात्मिक संदेश, सनातन विचार और सकारात्मक ज्ञान को अधिक से अधिक लोगों तक पहुँचाने की असली वजह। 🙏🚩",
-    youtubeId: "36dUMqVPKhA",
-    thumb: एकबाबाजीकसोशलमीडियाक्योंचाहिएु,
-  },
+  // {
+  //   id: 7,
+  //   title: "एक बाबा जी को सोशल मीडिया क्यों चाहिए? 🤔 जानिए असली वजह!",
+  //   keywords: "बाबा जी, सोशल मीडिया, संत, सनातन धर्म, आध्यात्मिक ज्ञान, धार्मिक वीडियो, संतों की बातें, भक्ति, सनातन संस्कृति, धर्म प्रचार",
+  //   category: CAT,
+  //   description:
+  //     "एक बाबा जी को सोशल मीडिया की जरूरत क्यों पड़ती है? 🤔 इस वीडियो में जानिए सोशल मीडिया के माध्यम से आध्यात्मिक संदेश, सनातन विचार और सकारात्मक ज्ञान को अधिक से अधिक लोगों तक पहुँचाने की असली वजह। 🙏🚩",
+  //   youtubeId: "36dUMqVPKhA",
+  //   thumb: एकबाबाजीकसोशलमीडियाक्योंचाहिएु,
+  // },
 ];
 
 /* =========================================================
@@ -731,8 +724,8 @@ export default function VideoEditingShowcase() {
                 data-i={i}
                 className={`lg-card ${i === activeIndex ? "on" : ""}`}
                 onClick={() => openVideo(i)}
-              >
-                <img className="thumb" src={v.thumb} alt={v.title} draggable={false} />
+              > 
+                {/* <img className="thumb" src={v.thumb} alt={v.title} draggable={false} /> */}
                 {modalIndex === null && sectionInView && visible.has(i) && (
                   <LiveFrame
                     id={v.youtubeId}

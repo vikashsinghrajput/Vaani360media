@@ -16,28 +16,34 @@ import {
    (image paths: apne project ke hisaab se adjust karna)
    ========================================================= */
 
-import ramKatha from "../../assets/creative/Ram Katha.jpg";
-import jagannathratyatra from "../../assets/creative/jagannath rath yatra.jpg";
-import divyadarbar1 from "../../assets/creative/divyadarbar1.png";
-import divyadarbar2 from "../../assets/creative/Divya Darbar1.jpg";
-import DayLeft1 from "../../assets/creative/DayLeft-1.jpg";
-import Ekadashi1 from "../../assets/creative/ekadashi-1.jpg";
-import Ekadashi2 from "../../assets/creative/Ekdasssi-2.jpg";
-import Ekadashi3 from "../../assets/creative/Ekdasssi-3.jpg";
-import SreeMadhBhagavadGita1 from "../../assets/creative/sree madh bhagavad gita-1.jpg";
-import SreeMadhBhagavadGita2 from "../../assets/creative/sree madh bhagavad gita-2.jpg";
-
-import DailyClipThumbnail1 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 1.jpeg";
-import DailyClipThumbnail2 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 2.jpeg";
-import DailyClipThumbnail3 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 3.jpeg";
-import DailyClipThumbnail4 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 4.jpeg";
-import DailyClipThumbnail5 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 5.jpeg";
-import DailyClipThumbnail6 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 6.jpg";
-import DailyClipThumbnail7 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 7.jpg";
-import DailyClipThumbnail8 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 8.jpg";
-import DailyClipThumbnail9 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 9.jpg";
-import DailyClipThumbnail10 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 10.jpg";
-import DailyClipThumbnail11 from "../../assets/Daily Clip Thumbnail/daily clip thumbnail 11.jpg";
+import ramKatha from "../../assets/creative/1.jpg";
+import jagannathratyatra from "../../assets/creative/12.jpg";
+import divyadarbar1 from "../../assets/creative/3.jpg";
+import divyadarbar2 from "../../assets/creative/4.webp";
+import DayLeft1 from "../../assets/creative/5.jpg";
+import Ekadashi1 from "../../assets/creative/6.jpg";
+import Ekadashi2 from "../../assets/creative/7.jpg";
+import Ekadashi3 from "../../assets/creative/8.webp";
+import SreeMadhBhagavadGita1 from "../../assets/creative/9.jpg"
+import SreeMadhBhagavadGita2 from "../../assets/creative/10.jpg"
+import SreeMadhBhagavadGita3 from "../../assets/creative/11.jpg"
+import SreeMadhBhagavadGita4 from "../../assets/creative/2.webp"
+import SreeMadhBhagavadGita5 from "../../assets/creative/13.jpg"
+import SreeMadhBhagavadGita6 from "../../assets/creative/14.jpg"
+import SreeMadhBhagavadGita7 from "../../assets/creative/15.jpg"
+// Thu
+import DailyClipThumbnail1 from "../../assets/Daily Clip Thumbnail/thumbnail 1.webp";
+import DailyClipThumbnail2 from "../../assets/Daily Clip Thumbnail/thumbnail 2.jpg";
+import DailyClipThumbnail3 from "../../assets/Daily Clip Thumbnail/thumbnail 5.jpg";
+import DailyClipThumbnail4 from "../../assets/Daily Clip Thumbnail/thumbnail 4.jpg";
+import DailyClipThumbnail5 from "../../assets/Daily Clip Thumbnail/thumbnail 3.jpg";
+import DailyClipThumbnail6 from "../../assets/Daily Clip Thumbnail/thumbnail 6.jpg";
+import DailyClipThumbnail7 from "../../assets/Daily Clip Thumbnail/thumbnail 7.jpg";
+import DailyClipThumbnail8 from "../../assets/Daily Clip Thumbnail/thumbnail 8.jpg";
+import DailyClipThumbnail9 from "../../assets/Daily Clip Thumbnail/thumbnail 10.jpg";
+import DailyClipThumbnail10 from "../../assets/Daily Clip Thumbnail/thumbnail 11.jpg";
+import DailyClipThumbnail11 from "../../assets/Daily Clip Thumbnail/thumbnail 12.jpg";
+import DailyClipThumbnail12 from "../../assets/Daily Clip Thumbnail/thumbnail 13.jpg";
 
 import LivekathaThumbnail from "../../assets/Live_katha_Thumbnail/live katha 1.jpg";
 
@@ -58,7 +64,9 @@ import DailyVichar11 from "../../assets/Daily_Vichar/VICHAR 11.jpg";
 import DailyVichar12 from "../../assets/Daily_Vichar/VICHAR 12.jpg";
 import DailyVichar13 from "../../assets/Daily_Vichar/VICHAR 13.jpg";
 import DailyVichar14 from "../../assets/Daily_Vichar/VICHAR 14.jpg";
-import DailyVichar15 from "../../assets/Daily_Vichar/VICHAR 15.jpeg";
+import DailyVichar15 from "../../assets/Daily_Vichar/VICHAR 15.jpg";
+
+import DailyVichar16 from "../../assets/Daily_Vichar/Vichar-16.jpg";
 
 import DonationPoster1 from "../../assets/Donation Poster/DONATION 1.jpg";
 import DonationPoster2 from "../../assets/Donation Poster/DONATION 2.jpg";
@@ -119,15 +127,30 @@ const carData = {
     poster(DayLeft1, "Days Left Poster", "Event countdown days left poster design"),
     poster(SreeMadhBhagavadGita1, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
     poster(SreeMadhBhagavadGita2, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
+    poster(SreeMadhBhagavadGita3, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
+    poster(SreeMadhBhagavadGita4, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
+    poster(SreeMadhBhagavadGita5, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
+    poster(SreeMadhBhagavadGita6, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
+    poster(SreeMadhBhagavadGita7, "Shrimad Bhagavad Gita Poster", "Shrimad Bhagavad Gita katha poster design"),
   ],
   Daily_Clip_Thumbnail: set(
     [
       DailyClipThumbnail1, DailyClipThumbnail2, DailyClipThumbnail3, DailyClipThumbnail4,
       DailyClipThumbnail5, DailyClipThumbnail6, DailyClipThumbnail7, DailyClipThumbnail8,
-      DailyClipThumbnail9, DailyClipThumbnail10, DailyClipThumbnail11,
+      DailyClipThumbnail9, DailyClipThumbnail10, DailyClipThumbnail11,DailyClipThumbnail12
     ],
     "Daily Clip Thumbnail",
     "Devotional daily clip YouTube thumbnail design"
+  ),
+
+    Daily_Vichar: set(
+    [
+      DailyVichar1, DailyVichar2, DailyVichar3, DailyVichar4, DailyVichar5,
+      DailyVichar6, DailyVichar7, DailyVichar8, DailyVichar9, DailyVichar10,
+      DailyVichar11, DailyVichar12, DailyVichar13, DailyVichar14,DailyVichar15,DailyVichar16
+    ],
+    "Daily Vichar",
+    "Daily vichar spiritual quote design"
   ),
   Live_katha_Thumbnail: set([LivekathaThumbnail], "Live Katha Thumbnail", "Live katha YouTube thumbnail design"),
   Donation_Vichar: set(
@@ -140,15 +163,7 @@ const carData = {
   ),
   L_Band: set([Lband1, Lband2, Lband3, Lband4, Lband5], "L Band", "L band design for live patti"),
   Live_katha_Patii: set([LivekathaPatii1, LivekathaPatii2], "Live Katha Patti", "Live katha patti design"),
-  Daily_Vichar: set(
-    [
-      DailyVichar1, DailyVichar2, DailyVichar3, DailyVichar4, DailyVichar5,
-      DailyVichar6, DailyVichar7, DailyVichar8, DailyVichar9, DailyVichar10,
-      DailyVichar11, DailyVichar12, DailyVichar13, DailyVichar14, DailyVichar15,
-    ],
-    "Daily Vichar",
-    "Daily vichar spiritual quote design"
-  ),
+
 };
 
 const categoryLabels = {
