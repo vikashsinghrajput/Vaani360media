@@ -12,6 +12,7 @@ import WhatElevionMedia from "./WhatElevionMedia";
 import ClientsSection from "./ClientsSection_LogoMarquee";
 import GoogleReviews from "./GoogleReviews";
 import Babaimage from "../../assets/Baba_Home.png";
+import PaymentGateway from "../PaymentGateway/PaymentGateway";
 
 /* ───────── Brand colors (from logo) ───────── */
 const C = {
@@ -550,6 +551,7 @@ export default function DigitalMarketingHero() {
 
       <WhiteServicesUI/>
       <SpiritualProjectsSection />
+
       <ProductVideoCarousel />
       <CarStudio />
       <ClientsSection />
