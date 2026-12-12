@@ -1,4 +1,4 @@
-import { useRef, useState,useEffect } from "react";
+import { useState } from "react";
 
 
 /* Vaani 360 Media brand palette: orange + charcoal on light.
@@ -32,12 +32,6 @@ const EMAILJS_PUBLIC_KEY = "W4G86M_g7xq2ZPgSn";
 // with "To Email" set to {{email}} in that template's Settings tab.
 // If you don't want an auto-reply, leave this as "" (empty string).
 const EMAILJS_AUTOREPLY_TEMPLATE_ID = "template_63o7kbq";
-
-// ---- Google reCAPTCHA v2 ----
-// 1. Register your site at https://www.google.com/recaptcha/admin (choose "v2 Checkbox")
-// 2. Paste the SITE KEY here
-// 3. Paste the SECRET KEY into EmailJS → your Email Service → reCAPTCHA section
-const RECAPTCHA_SITE_KEY = "6Leaq0UuAAAAAMI57j7zHSXjNeIj97as2r2P1OOx";
 
 const globalStyles = `
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
@@ -165,7 +159,6 @@ const globalStyles = `
   }
 
   .submit-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
-  .submit-row .captcha { flex: 0 0 auto; max-width: 100%; }
   .submit-row .liquid-submit { flex: 1 1 220px; }
 
   .contact-input {
@@ -253,47 +246,12 @@ const globalStyles = `
 const services = ["Website Development", "Website Design", "Video Editing", "Graphic Design", "Social Media", "Paid Ads"];
 
 export default function Contact() {
-  const [selectedServices, setSelectedServices] = useState(["SEO"]);
+  const [selectedServices, setSelectedServices] = useState([]);
   const [form, setForm] = useState({ name: "", phone: "", email: "", business: "", budget: "", message: "" });
   const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [btnHover, setBtnHover] = useState(false);
   const [sending, setSending] = useState(false);
-  const [captchaReady, setCaptchaReady] = useState(false);
-  const captchaRef = useRef(null);
-  const widgetIdRef = useRef(null);
-
-  // Load the reCAPTCHA script once and render the widget
-  useEffect(() => {
-    if (!RECAPTCHA_SITE_KEY || RECAPTCHA_SITE_KEY === "YOUR_RECAPTCHA_SITE_KEY") return;
-
-    const renderWidget = () => {
-      if (window.grecaptcha && captchaRef.current && widgetIdRef.current === null) {
-        widgetIdRef.current = window.grecaptcha.render(captchaRef.current, {
-          sitekey: RECAPTCHA_SITE_KEY,
-        });
-        setCaptchaReady(true);
-      }
-    };
-
-    if (window.grecaptcha && window.grecaptcha.render) {
-      renderWidget();
-      return;
-    }
-
-    const existing = document.getElementById("recaptcha-script");
-    if (!existing) {
-      window.onRecaptchaLoad = renderWidget;
-      const script = document.createElement("script");
-      script.id = "recaptcha-script";
-      script.src = "https://www.google.com/recaptcha/api.js?onload=onRecaptchaLoad&render=explicit";
-      script.async = true;
-      script.defer = true;
-      document.body.appendChild(script);
-    } else {
-      window.onRecaptchaLoad = renderWidget;
-    }
-  }, []);
 
   const toggleService = (s) => {
     setSelectedServices((prev) =>
@@ -305,19 +263,12 @@ export default function Contact() {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  const sendEmail = async (templateId, templateParams, captchaToken) => {
-    // Per EmailJS docs, the reCAPTCHA token must live INSIDE template_params,
-    // under the exact key "g-recaptcha-response" — not at the top level.
-    const finalParams = { ...templateParams };
-    if (captchaToken) {
-      finalParams["g-recaptcha-response"] = captchaToken;
-    }
-
+  const sendEmail = async (templateId, templateParams) => {
     const body = {
       service_id: EMAILJS_SERVICE_ID,
       template_id: templateId,
       user_id: EMAILJS_PUBLIC_KEY,
-      template_params: finalParams,
+      template_params: templateParams,
     };
 
     const res = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
@@ -337,14 +288,15 @@ export default function Contact() {
       return;
     }
 
-    const recaptchaEnabled = RECAPTCHA_SITE_KEY && RECAPTCHA_SITE_KEY !== "YOUR_RECAPTCHA_SITE_KEY";
-    let captchaToken = "";
-    if (recaptchaEnabled) {
-      captchaToken = window.grecaptcha ? window.grecaptcha.getResponse(widgetIdRef.current) : "";
-      if (!captchaToken) {
-        setError("Please verify you're not a robot before submitting.");
-        return;
-      }
+    const emailIsValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim());
+    if (!emailIsValid) {
+      setError("Please enter a valid email address.");
+      return;
+    }
+
+    if (selectedServices.length === 0) {
+      setError("Please select at least one service.");
+      return;
     }
 
     setError("");
@@ -361,11 +313,11 @@ export default function Contact() {
       };
 
       // 1) Notify the business
-      await sendEmail(EMAILJS_TEMPLATE_ID, templateParams, captchaToken);
+      await sendEmail(EMAILJS_TEMPLATE_ID, templateParams);
 
-      // 2) Optionally confirm to the customer (no captcha token needed on this one)
+      // 2) Optionally send a confirmation email to the customer
       if (EMAILJS_AUTOREPLY_TEMPLATE_ID) {
-        await sendEmail(EMAILJS_AUTOREPLY_TEMPLATE_ID, templateParams, null);
+        await sendEmail(EMAILJS_AUTOREPLY_TEMPLATE_ID, templateParams);
       }
 
       setSubmitted(true);
@@ -373,15 +325,12 @@ export default function Contact() {
       setError("Something went wrong sending your message. Please try again, or contact us directly.");
     } finally {
       setSending(false);
-      if (recaptchaEnabled && window.grecaptcha) {
-        window.grecaptcha.reset(widgetIdRef.current);
-      }
     }
   };
 
   const resetForm = () => {
     setForm({ name: "", phone: "", email: "", business: "", budget: "", message: "" });
-    setSelectedServices(["SEO"]);
+    setSelectedServices([]);
     setError("");
     setSubmitted(false);
   };
@@ -459,7 +408,7 @@ export default function Contact() {
               },
             ].map((item) => (
               <div
-                key={item.label}
+                key={item.val}
                 className={`info-row ${item.href ? "link" : ""}`}
                 onClick={() => item.href && (window.location.href = item.href)}
                 role={item.href ? "link" : undefined}
@@ -531,7 +480,7 @@ export default function Contact() {
                     {services.map((s) => {
                       const active = selectedServices.includes(s);
                       return (
-                        <button key={s} onClick={() => toggleService(s)} className={`svc-btn ${active ? "on" : ""}`}>
+                        <button type="button" key={s} onClick={() => toggleService(s)} className={`svc-btn ${active ? "on" : ""}`}>
                           {s}
                         </button>
                       );
@@ -559,15 +508,10 @@ export default function Contact() {
 
                 {error && <p style={{ color: "#C0392B", fontSize: 14, margin: "0 0 10px" }}>{error}</p>}
 
-                {/* Captcha + Submit on one row (stacks on small screens) */}
+                {/* Submit button */}
                 <div className="submit-row">
-                  {RECAPTCHA_SITE_KEY && RECAPTCHA_SITE_KEY !== "YOUR_RECAPTCHA_SITE_KEY" && (
-                    <div className="captcha">
-                      <div ref={captchaRef} />
-                    </div>
-                  )}
-
                   <button
+                    type="button"
                     onClick={handleSubmit}
                     disabled={sending}
                     className="liquid-submit"
@@ -606,7 +550,7 @@ export default function Contact() {
                   ))}
                 </div>
 
-                <button onClick={resetForm} className="back-btn"
+                <button type="button" onClick={resetForm} className="back-btn"
                   style={{ borderRadius: 12, padding: "11px 26px", fontSize: 15, fontWeight: 700, cursor: "pointer", fontFamily: "'Inter', sans-serif", color: "#fff" }}>
                   ← Go Back
                 </button>
