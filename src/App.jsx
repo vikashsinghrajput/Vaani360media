@@ -7,6 +7,7 @@ import Footer from "./component/Layout/Footer";
 import WhatsAppButton from "./component/Layout/WhatsAppButton";
 import ScrollToTop from "./component/Layout/ScrollToTop";
 import PaymentComponent from "./component/Services/PaymentComponent";
+import PdfLibrary from "./component/Home/PdfLibrary";
 
 const Services = lazy(() => import("./component/Services/Services"));
 const PricingSection = lazy(() => import("./component/Pricing/PricingSection"));
@@ -81,6 +82,10 @@ function App() {
           />
           <Route path="/how-it-works" element={<HowWeWork />} />
           <Route path="/faq" element={<FAQSection />} />
+            <Route
+            path="/private-documents"
+            element={<PdfLibrary/>}
+          />
         </Routes>
       </Suspense>
 
