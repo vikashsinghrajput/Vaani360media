@@ -9,15 +9,6 @@ const EMAILJS_SERVICE_ID = "service_efgqrfq";
 const EMAILJS_TEMPLATE_ID = "template_uxwycqq";
 const EMAILJS_PUBLIC_KEY = "W4G86M_g7xq2ZPgSn";   // EmailJS dashboard > Account > API Keys
 
-// ─────────────────────────────────────────────────────────
-//  🔧 reCAPTCHA v2 CONFIG
-//  1. https://www.google.com/recaptcha/admin/create pe site register karo
-//     (type: "reCAPTCHA v2" -> "I'm not a robot Checkbox")
-//  2. Yahan neeche apni SITE KEY paste karo
-//  3. SECRET KEY EmailJS -> apna Template -> Settings tab -> "Enable reCAPTCHA V2
-//     verification" mein paste karo
-// ─────────────────────────────────────────────────────────
-const RECAPTCHA_SITE_KEY = "6LfDeoctAAAAAGDA9ty2egIf1trKByn_k7NU2gtH";
 
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const DAYS   = ["Mo","Tu","We","Th","Fr","Sa","Su"];
@@ -146,8 +137,6 @@ const STYLES = `
 }
 .bd-field input::placeholder { color: #B9A88C; }
 .bd-field input:focus { background: #fff; border-color: var(--gold-2); box-shadow: 0 0 0 4px rgba(184,134,11,.16); }
-.bd-captcha { display: flex; justify-content: center; padding-top: 2px; }
-@media (max-width: 360px) { .bd-captcha > div { transform: scale(.88); transform-origin: center; } }
 .bd-error { padding: 11px 16px; border-radius: 16px; font-size: 13px; color: #B3261E; background: rgba(255,240,238,.85); border: 1px solid rgba(240,170,160,.8); }
 
 /* success */
@@ -206,10 +195,6 @@ export default function BookDemoModal({ isOpen, onClose }) {
   const [loading, setLoading]           = useState(false);
   const [error, setError]               = useState("");
 
-  // ── reCAPTCHA state/refs ──
-  const captchaRef    = useRef(null);
-  const widgetIdRef   = useRef(null);
-  const recaptchaOn   = RECAPTCHA_SITE_KEY && RECAPTCHA_SITE_KEY !== "YOUR_RECAPTCHA_SITE_KEY";
 
   // Lock page scroll WITHOUT the layout jumping sideways:
   // scrollbar-gutter keeps the scrollbar's space reserved while overflow is hidden.
@@ -245,47 +230,11 @@ export default function BookDemoModal({ isOpen, onClose }) {
       setError("");
       setYear(today.getFullYear());
       setMonth(today.getMonth());
-      widgetIdRef.current = null;
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isOpen]);
 
-  // The captcha <div> is removed when we leave step 2 — forget its widget id,
-  // so it is rendered again when the user comes back (Back → Continue).
-  useEffect(() => {
-    if (step !== 2) widgetIdRef.current = null;
-  }, [step]);
 
-  // Load reCAPTCHA script + render widget once we reach Step 2
-  useEffect(() => {
-    if (!isOpen || step !== 2 || submitted || !recaptchaOn) return;
-
-    const renderWidget = () => {
-      if (window.grecaptcha && captchaRef.current && widgetIdRef.current === null) {
-        widgetIdRef.current = window.grecaptcha.render(captchaRef.current, {
-          sitekey: RECAPTCHA_SITE_KEY,
-        });
-      }
-    };
-
-    if (window.grecaptcha && window.grecaptcha.render) {
-      renderWidget();
-      return;
-    }
-
-    const existing = document.getElementById("recaptcha-script");
-    if (!existing) {
-      window.onRecaptchaLoad = renderWidget;
-      const script = document.createElement("script");
-      script.id = "recaptcha-script";
-      script.src = "https://www.google.com/recaptcha/api.js?onload=onRecaptchaLoad&render=explicit";
-      script.async = true;
-      script.defer = true;
-      document.body.appendChild(script);
-    } else {
-      window.onRecaptchaLoad = renderWidget;
-    }
-  }, [isOpen, step, submitted, recaptchaOn]);
 
   if (!isOpen) return null;
 
@@ -327,15 +276,6 @@ export default function BookDemoModal({ isOpen, onClose }) {
   const handleSubmit = async () => {
     if (!form.name || !form.email) return;
 
-    // Verify captcha before sending, if enabled
-    let captchaToken = "";
-    if (recaptchaOn) {
-      captchaToken = window.grecaptcha ? window.grecaptcha.getResponse(widgetIdRef.current) : "";
-      if (!captchaToken) {
-        setError("Please verify you're not a robot before submitting.");
-        return;
-      }
-    }
 
     setLoading(true);
     setError("");
@@ -368,11 +308,6 @@ export default function BookDemoModal({ isOpen, onClose }) {
       `.trim(),
     };
 
-    // reCAPTCHA token must live INSIDE template_params, under the exact
-    // key "g-recaptcha-response" — this is required by EmailJS's API.
-    if (captchaToken) {
-      templateParams["g-recaptcha-response"] = captchaToken;
-    }
 
     try {
       await emailjs.send(
@@ -385,9 +320,6 @@ export default function BookDemoModal({ isOpen, onClose }) {
     } catch (err) {
       console.error("EmailJS error:", err);
       setError("Email send karne mein problem aayi. Dobara try karein.");
-      if (recaptchaOn && window.grecaptcha) {
-        window.grecaptcha.reset(widgetIdRef.current);
-      }
     } finally {
       setLoading(false);
     }
@@ -560,12 +492,6 @@ export default function BookDemoModal({ isOpen, onClose }) {
                 </div>
               ))}
 
-              {/* reCAPTCHA v2 widget */}
-              {recaptchaOn && (
-                <div className="bd-captcha">
-                  <div ref={captchaRef} />
-                </div>
-              )}
 
               {error && <div className="bd-error" role="alert">⚠️ {error}</div>}
             </div>
