@@ -37,7 +37,7 @@ const EMAILJS_AUTOREPLY_TEMPLATE_ID = "template_63o7kbq";
 // 1. Register your site at https://www.google.com/recaptcha/admin (choose "v2 Checkbox")
 // 2. Paste the SITE KEY here
 // 3. Paste the SECRET KEY into EmailJS → your Email Service → reCAPTCHA section
-const RECAPTCHA_SITE_KEY = "6Leaq0UuAAAAAG-yiDEnFz1ecK-zQu1uPBbzZggG";
+const RECAPTCHA_SITE_KEY = "6Leaq0UuAAAAAMI57j7zHSXjNeIj97as2r2P1OOx";
 
 const globalStyles = `
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
