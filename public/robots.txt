@@ -1,4 +1,31 @@
-User-agent: *
-Allow: /
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-Sitemap: https://elevionmedia.com/sitemap.xml
+  <url>
+    <loc>https://vaani360media.in/</loc>
+  </url>
+
+  <url>
+    <loc>https://vaani360media.in/pricing</loc>
+  </url>
+
+  <url>
+    <loc>https://vaani360media.in/contact</loc>
+  </url>
+  <url>
+  <loc>https://vaani360media.in/services/video-editing</loc>
+</url>
+
+<url>
+  <loc>https://vaani360media.in/services/graphic-design</loc>
+</url>
+
+<url>
+  <loc>https://vaani360media.in/services/social-media-marketing</loc>
+</url>
+
+<url>
+  <loc>https://vaani360media.in/services/web-development</loc>
+</url>
+
+</urlset>
