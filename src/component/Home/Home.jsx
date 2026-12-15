@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import CarStudio from "./GraphicDesignSection";
 import WhiteServicesUI from "../About/About";
@@ -26,13 +27,13 @@ const C = {
   grey: "#777777",
   ivory: "#FFFAF5",
   line: "#F0E2D4",
-}
+};
 
 const WHATSAPP_URL =
   "https://api.whatsapp.com/send/?phone=8287686509&text=Hi%21+I%E2%80%99m+interested+in+working+with+India%E2%80%99s+%231+Spiritual+Digital+Marketing+Agency.+I%E2%80%99d+like+to+know+more+about+your+services+and+growth+solutions.&type=phone_number&app_absent=0";
 
 const SEO_KEYWORDS = [
-  "Elevion Media",
+  "Vaani 360 Media",
   "spiritual digital marketing agency",
   "digital marketing for temples",
   "temple website development",
@@ -111,11 +112,16 @@ const services = {
       "Monthly Performance & Growth Reports",
     ],
   },
-}
+};
 
 const marqueeItems = [
-  "Web Development", "Video Editing", "Graphic Design", "Social Media",
-  "Temples", "Trusts", "Spiritual Leaders",
+  "Web Development",
+  "Video Editing",
+  "Graphic Design",
+  "Social Media",
+  "Temples",
+  "Trusts",
+  "Spiritual Leaders",
 ];
 
 /* ───────── Styles ───────── */
@@ -325,33 +331,45 @@ export default function DigitalMarketingHero() {
 
   useEffect(() => {
     document.title =
-      "Spiritual Digital Marketing Agency | Web Development, Video Editing, Graphic Design & Social Media";
+      "Spiritual Digital Marketing Agency in India | Vaani 360 Media";
+
     const setMeta = (name, content) => {
       let meta = document.querySelector(`meta[name="${name}"]`);
+
       if (!meta) {
         meta = document.createElement("meta");
         meta.setAttribute("name", name);
         document.head.appendChild(meta);
       }
+
       meta.setAttribute("content", content);
-    }
+    };
+
     setMeta(
       "description",
-      "Spiritual digital marketing agency for temples, trusts and spiritual leaders. Web development, video editing, graphic design and social media management by Elevion Media."
+      "Vaani 360 Media helps temples, trusts and spiritual leaders grow online with professional website development, devotional video editing, graphic design and social media marketing."
     );
-    setMeta("keywords", SEO_KEYWORDS.join(", "));
   }, []);
 
   useEffect(() => {
     if (!modal) return;
+
     const onKey = (e) => e.key === "Escape" && setModal(null);
+
     window.addEventListener("keydown", onKey);
+
     return () => window.removeEventListener("keydown", onKey);
   }, [modal]);
 
   // External link → window.open (navigate() is only for in-app routes)
-  const openWhatsApp = () => window.open(WHATSAPP_URL, "_blank", "noopener,noreferrer");
-  const pick = (n) => { setActive(n); setModal(n); }
+  const openWhatsApp = () =>
+    window.open(WHATSAPP_URL, "_blank", "noopener,noreferrer");
+
+  const pick = (n) => {
+    setActive(n);
+    setModal(n);
+  };
+
   const detail = modal ? services[modal] : null;
 
   return (
@@ -361,9 +379,39 @@ export default function DigitalMarketingHero() {
 
         {/* Background decoration */}
         <div className="dm-dots" />
-        <div className="dm-orb" style={{ width: 420, height: 420, background: "#FFD9B8", opacity: .6, top: -80, left: "8%" }} />
-        <div className="dm-orb" style={{ width: 300, height: 300, background: "#FFB26B", opacity: .3, bottom: 0, right: 0 }} />
-        <div className="dm-mandala" style={{ top: -60, right: "8%", width: 340, height: 340, opacity: .08 }}>
+        <div
+          className="dm-orb"
+          style={{
+            width: 420,
+            height: 420,
+            background: "#FFD9B8",
+            opacity: 0.6,
+            top: -80,
+            left: "8%",
+          }}
+        />
+        <div
+          className="dm-orb"
+          style={{
+            width: 300,
+            height: 300,
+            background: "#FFB26B",
+            opacity: 0.3,
+            bottom: 0,
+            right: 0,
+          }}
+        />
+
+        <div
+          className="dm-mandala"
+          style={{
+            top: -60,
+            right: "8%",
+            width: 340,
+            height: 340,
+            opacity: 0.08,
+          }}
+        >
           <svg viewBox="0 0 200 200" style={{ animation: "spin 60s linear infinite" }}>
             {[0, 30, 60, 90, 120, 150].map((deg) => (
               <g key={deg} transform={`rotate(${deg} 100 100)`}>
@@ -377,7 +425,17 @@ export default function DigitalMarketingHero() {
             <circle cx="100" cy="100" r="10" fill={C.orange} />
           </svg>
         </div>
-        <div className="dm-mandala" style={{ bottom: -40, left: -40, width: 260, height: 260, opacity: .07 }}>
+
+        <div
+          className="dm-mandala"
+          style={{
+            bottom: -40,
+            left: -40,
+            width: 260,
+            height: 260,
+            opacity: 0.07,
+          }}
+        >
           <svg viewBox="0 0 200 200" style={{ animation: "spinRev 80s linear infinite" }}>
             {[0, 45, 90, 135].map((deg) => (
               <g key={deg} transform={`rotate(${deg} 100 100)`}>
@@ -391,20 +449,21 @@ export default function DigitalMarketingHero() {
 
         {/* ───────── HERO ───────── */}
         <section className="dm-hero">
-
-          {/* RIGHT — Baba Ji + rotating sunrise (placed right via CSS order) */}
+          {/* RIGHT — Baba Ji + rotating sunrise */}
           <div className="dm-visual">
             <div className="dm-sun" aria-hidden="true">
               <div className="dm-disc" />
               <div className="dm-rays" />
               <div className="dm-rays2" />
             </div>
+
             <div className="dm-photo">
               <img
                 src={Babaimage}
-                alt="Spiritual brand expert"
+                alt="Spiritual leader featured on Vaani 360 Media homepage"
                 onError={(e) => {
-                  e.target.src = "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=700&q=90&auto=format&fit=crop&crop=faces";
+                  e.target.src =
+                    "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=700&q=90&auto=format&fit=crop&crop=faces";
                 }}
               />
             </div>
@@ -414,9 +473,12 @@ export default function DigitalMarketingHero() {
               <div>
                 <b>Graphic Design</b>
                 <small>Posters &amp; Thumbnails</small>
-                <div className="dm-bar"><i style={{ width: "85%" }} /></div>
+                <div className="dm-bar">
+                  <i style={{ width: "85%" }} />
+                </div>
               </div>
             </div>
+
             <div className="dm-card b">
               <div className="ic">🙏</div>
               <div>
@@ -424,6 +486,7 @@ export default function DigitalMarketingHero() {
                 <small>Happy Clients</small>
               </div>
             </div>
+
             <div className="dm-card c">
               <div className="ic">📱</div>
               <div>
@@ -431,12 +494,15 @@ export default function DigitalMarketingHero() {
                 <small>Content &amp; Growth</small>
               </div>
             </div>
+
             <div className="dm-card d">
               <div className="ic">🎬</div>
               <div>
                 <b>98.2%</b>
                 <small>Campaign Success</small>
-                <div className="dm-bar"><i style={{ width: "98%" }} /></div>
+                <div className="dm-bar">
+                  <i style={{ width: "98%" }} />
+                </div>
               </div>
             </div>
           </div>
@@ -471,7 +537,9 @@ export default function DigitalMarketingHero() {
                   aria-pressed={active === n}
                   onClick={() => pick(n)}
                 >
-                  <span className="ic" aria-hidden="true">{services[n].icon}</span>
+                  <span className="ic" aria-hidden="true">
+                    {services[n].icon}
+                  </span>
                   <span>
                     <b>{n}</b>
                     <small>{services[n].short}</small>
@@ -485,6 +553,7 @@ export default function DigitalMarketingHero() {
                 <span className="ring" />
                 Get Started
               </button>
+
               <div className="dm-loc">
                 <span style={{ fontSize: 18 }}>🪔</span>
                 Ghaziabad, India
@@ -514,7 +583,10 @@ export default function DigitalMarketingHero() {
             {[0, 1].map((g) => (
               <div key={g}>
                 {marqueeItems.map((item) => (
-                  <span key={item} style={{ display: "flex", alignItems: "center" }}>
+                  <span
+                    key={item}
+                    style={{ display: "flex", alignItems: "center" }}
+                  >
                     <span className="it">{item}</span>
                     <span className="sep" />
                   </span>
@@ -533,26 +605,37 @@ export default function DigitalMarketingHero() {
               aria-modal="true"
               onClick={(e) => e.stopPropagation()}
             >
-              <button className="dm-close" aria-label="Close" onClick={() => setModal(null)}>✕</button>
+              <button
+                className="dm-close"
+                aria-label="Close"
+                onClick={() => setModal(null)}
+              >
+                ✕
+              </button>
+
               <div className="big">{detail.icon}</div>
               <h2>{modal}</h2>
               <p className="tag">{detail.tagline}</p>
               <p className="desc">{detail.description}</p>
+
               {detail.features.map((f) => (
                 <div className="dm-feat" key={f}>
                   <i />
                   <span>{f}</span>
                 </div>
               ))}
-              <button className="dm-btn" onClick={openWhatsApp}>Got it, Let's Talk</button>
+
+              <button className="dm-btn" onClick={openWhatsApp}>
+                Got it, Let's Talk
+              </button>
             </div>
           </div>
         )}
       </div>
 
-      <WhiteServicesUI/>
+      <WhiteServicesUI />
       <SpiritualProjectsSection />
-<PdfLibrary/>
+      <PdfLibrary />
       <ProductVideoCarousel />
       <CarStudio />
       <ClientsSection />
