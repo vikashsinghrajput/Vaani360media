@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 /* =========================================================
-   ELEVION MEDIA — GRAPHIC DESIGN · LIQUID GLASS
+   VAANI 360 MEDIA — GRAPHIC DESIGN · LIQUID GLASS
    Mobile-first responsive version
    (image paths: apne project ke hisaab se adjust karna)
    ========================================================= */
@@ -84,27 +84,6 @@ import Lband2 from "../../assets/L band/L band 2.png";
 import Lband3 from "../../assets/L band/L band 3.png";
 import Lband4 from "../../assets/L band/L band 4.png";
 import Lband5 from "../../assets/L band/L band 5.png";
-
-const SEO_KEYWORDS = [
-  "Elevion Media",
-  "graphic design agency",
-  "devotional graphic design",
-  "spiritual graphic design",
-  "religious poster design",
-  "devotional poster design",
-  "Baba Ji poster design",
-  "spiritual social media creatives",
-  "Bhakti social media design",
-  "Sanatan graphic design",
-  "devotional thumbnail design",
-  "YouTube thumbnail design",
-  "Instagram post design",
-  "spiritual branding",
-  "religious event poster design",
-  "darbar poster design",
-  "spiritual content design",
-  "devotional social media management",
-];
 
 /* =========================================================
    DATA
@@ -474,26 +453,6 @@ const CarStudio = () => {
     return () => { el.style.scrollbarGutter = prev; };
   }, []);
 
-  /* SEO */
-  useEffect(() => {
-    document.title = "Graphic Design for Spiritual Brands | Elevion Media";
-    const setMeta = (name, content) => {
-      let m = document.querySelector(`meta[name="${name}"]`);
-      if (!m) {
-        m = document.createElement("meta");
-        m.setAttribute("name", name);
-        document.head.appendChild(m);
-      }
-      m.setAttribute("content", content);
-    };
-    setMeta(
-      "description",
-      "Elevion Media creates professional devotional and spiritual graphic designs, religious posters, social media creatives, YouTube thumbnails, branding and event designs for Baba Ji, gurus and spiritual brands."
-    );
-    setMeta("keywords", SEO_KEYWORDS.join(", "));
-    setMeta("robots", "index, follow");
-  }, []);
-
   const prev = () => setActiveImage((c) => (c === 0 ? total - 1 : c - 1));
   const next = () => setActiveImage((c) => (c === total - 1 ? 0 : c + 1));
 
@@ -560,7 +519,7 @@ const CarStudio = () => {
         <div className="gd-head">
           <div className="gd-chip gd-glass">GRAPHIC DESIGN</div>
           <h2>We Design Your Visual Identity</h2>
-          <p>Creative, premium and purposeful designs crafted to build a strong visual identity for spiritual brands.</p>
+          <p>Vaani 360 Media creates professional devotional posters, spiritual social media creatives, YouTube thumbnails and graphic designs for temples, trusts and spiritual brands.</p>
         </div>
 
         <div className="gd-layout">
@@ -620,9 +579,10 @@ const CarStudio = () => {
                 key={currentImage.src}
                 className="gd-main"
                 src={currentImage.src}
-                alt={`${currentImage.alt} | Elevion Media Graphic Design`}
+                alt={`${currentImage.alt} | Vaani 360 Media Graphic Design`}
                 title={`${currentImage.title} | Click to enlarge`}
                 draggable={false}
+                decoding="async"
               />
 
               <button className="gd-btn" onClick={(e) => { e.stopPropagation(); setIsImageOpen(true); }}>
@@ -646,7 +606,7 @@ const CarStudio = () => {
                     aria-label={`Show ${img.title}`}
                     aria-current={i === activeImage}
                   >
-                    <img src={img.src} alt={`${img.alt} | Elevion Media Graphic Design`} loading="lazy" />
+                    <img src={img.src} alt={`${img.alt} | Vaani 360 Media Graphic Design`} loading="lazy" />
                   </button>
                 ))}
               </div>

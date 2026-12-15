@@ -9,10 +9,10 @@ import BookDemoModal from "./BookDemoModal";
 const LOGO_SRC = "/logo.png";
 
 const quickLinks = [
-  { icon: "🎬", title: "Video Editing",          sub: "Cinematic cuts, reels & ads",  to: "/services/video-editing" },
-  { icon: "🎨", title: "Graphic Design",         sub: "Logos, posts & brand visuals", to: "/services/graphic-design" },
-  { icon: "📱", title: "Social Media Marketing", sub: "Grow reach, drive engagement", to: "/services/social-media-marketing" },
-  { icon: "💻", title: "Website / Web Dev",      sub: "Fast, modern & responsive",    to: "/services/web-development" },
+  { icon: "🎬", title: "Video Editing",          sub: "Devotional videos, reels & ads", to: "/services/video-editing" },
+  { icon: "🎨", title: "Graphic Design",         sub: "Posters, thumbnails & brand creatives", to: "/services/graphic-design" },
+  { icon: "📱", title: "Social Media Marketing", sub: "Management for temples & spiritual brands", to: "/services/social-media-marketing" },
+  { icon: "💻", title: "Website Development",   sub: "Websites for temples, trusts & ashrams", to: "/services/web-development" },
 ];
 
 const features = [
@@ -618,7 +618,7 @@ export default function Footer() {
                   onError={(e) => (e.currentTarget.style.display = "none")}
                 />
                 <p className="text-[15px] text-[#232323]/60 max-w-md leading-relaxed">
-                  Website development, creative media and digital growth for temples, trusts and spiritual leaders.
+                  Vaani 360 Media is a spiritual digital marketing agency offering website development, social media management, video editing and graphic design for temples, trusts, ashrams and spiritual leaders.
                 </p>
               </div>
 

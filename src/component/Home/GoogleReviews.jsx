@@ -304,7 +304,7 @@ export default function ClientReviews({
         </h2>
 
         <p className="mt-4 max-w-md text-[16px] leading-relaxed text-[#6b6259] sm:text-[18px]">
-          Feedback shared by our clients on Google.
+          Explore client feedback on Vaani 360 Media’s digital services, including website development, social media management, devotional video editing and graphic design for temples, trusts, ashrams and spiritual brands.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

@@ -12,22 +12,6 @@ import कांवड़यात्राकायेरहस्यजान�
 import भगवानविष्णु from "../../assets/Short_Video_Thumbnail/क्यों सो जाते हैं भगवान विष्णु.jpg";
 import एकबाबाजीकसोशलमीडियाक्योंचाहिएु from "../../assets/Short_Video_Thumbnail/एक बाबा जी  को सोशल मीडिया क्यों चाहिए.jpg";
 
-const SEO_KEYWORDS = [
-  "360",
-  "devotional video editing",
-  "spiritual video editing",
-  "Baba Ji video editing",
-  "devotional social media management",
-  "spiritual social media marketing",
-  "religious content creation",
-  "Bhakti video editing",
-  "devotional reels editing",
-  "spiritual reels",
-  "YouTube devotional video editing",
-  "Instagram devotional content",
-  "Sanatan social media management",
-];
-
 const CAT = "धार्मिक / आध्यात्मिक";
 
 const videos = [
@@ -59,7 +43,7 @@ const videos = [
     // thumb: पुत्रदाएकादशी,
   },
     {
-    id: 3,
+    id: 5,
     title: "Creative devotional video editing with eye-catching visuals, smooth transitions, subtitles, and engaging storytelling.",
    keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
@@ -68,7 +52,7 @@ const videos = [
     // thumb: पुत्रदाएकादशी,
   },
    {
-    id: 4,
+    id: 6,
     title: "Creative devotional video editing with eye-catching visuals, smooth transitions, subtitles, and engaging storytelling.",
    keywords: "Video Editing, Spiritual Video Editing, Devotional Videos, Reels Editing, Motion Graphics, Subtitle Editing, Social Media Content, वीडियो एडिटिंग, भक्ति वीडियो",
     category: CAT,
@@ -189,7 +173,7 @@ const STYLES = `
 /* hero */
 .lg-hero { text-align: center; padding: clamp(40px, 7vw, 72px) 20px 8px; }
 .lg-eyebrow { display: inline-block; padding: 7px 16px; border-radius: 999px; margin-bottom: 18px; font-size: 11.5px; font-weight: 700; letter-spacing: .14em; color: var(--saffron-deep); }
-.lg-hero h1 {
+.lg-hero h2 {
   margin: 0; font-weight: 800; letter-spacing: -.035em; line-height: 1.04;
   font-size: clamp(34px, 6vw, 68px);
   background: linear-gradient(180deg, #2A1F14 30%, #7A5226 100%);
@@ -432,7 +416,7 @@ function LiveFrame({ id, delay = 0 }) {
       ref={frame}
       className={`lg-live ${playing ? "ready" : ""}`}
       src={`https://www.youtube.com/embed/${id}?enablejsapi=1&autoplay=1&mute=1&controls=0&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1&disablekb=1&fs=0&iv_load_policy=3`}
-      title="Preview"
+      title={`Video preview: ${id}`}
       allow="autoplay; encrypted-media"
       tabIndex={-1}
       aria-hidden="true"
@@ -497,9 +481,9 @@ function VideoModal({ video, index, total, dir, onClose, onPrev, onNext }) {
             <p>{video.description}</p>
             <div className="grow" />
             <div className="lg-brandcard">
-              <img src={logo} alt="360" />
+              <img src={logo} alt="Vaani 360 Media" />
               <div>
-                <b>360</b>
+                <b>Vaani 360 Media</b>
                 <small>Devotional &amp; Spiritual Social Media Management</small>
               </div>
             </div>
@@ -531,24 +515,7 @@ export default function VideoEditingShowcase() {
   const track = useRef(null);
   const drag = useRef({ down: false, moved: false, startX: 0, startLeft: 0 });
 
-  /* SEO */
-  useEffect(() => {
-    document.title = "Devotional & Spiritual Video Editing | 360";
-    const setMeta = (name, content) => {
-      let m = document.querySelector(`meta[name="${name}"]`);
-      if (!m) {
-        m = document.createElement("meta");
-        m.setAttribute("name", name);
-        document.head.appendChild(m);
-      }
-      m.setAttribute("content", content);
-    };
-    setMeta(
-      "description",
-      "360 provides professional devotional and spiritual video editing, Baba Ji video editing, devotional reels, YouTube content and social media management for spiritual brands and creators."
-    );
-    setMeta("keywords", SEO_KEYWORDS.join(", "));
-  }, []);
+
 
   /* warm up the connections to YouTube so the first video starts sooner */
   useEffect(() => {
@@ -699,7 +666,7 @@ export default function VideoEditingShowcase() {
         {/* HERO */}
         <section className="lg-hero">
           <div className="lg-eyebrow lg-glass">VIDEO PORTFOLIO</div>
-          <h1>Video Editing for<br />Spiritual Content</h1>
+          <h2>Video Editing for<br />Spiritual Content</h2>
           <p>Cinematic &amp; meaningful video editing for Baba Ji, devotional creators and spiritual brands.</p>
         </section>
 

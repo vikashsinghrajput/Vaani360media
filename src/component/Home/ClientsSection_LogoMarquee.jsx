@@ -59,8 +59,9 @@ export default function ClientsSection() {
           <h2>Our Clients</h2>
           <p className="team-subtitle">Trusted by spiritual voices and creators.</p>
           <p className="team-description">
-            We help spiritual creators grow their presence across YouTube,
-            Instagram, Facebook and other digital platforms.
+            Vaani 360 Media helps spiritual leaders, temples, trusts and devotional
+            creators build their digital presence through social media management,
+            creative design and video content across YouTube, Instagram and Facebook.
           </p>
         </header>
 
@@ -80,7 +81,13 @@ export default function ClientsSection() {
             {[...clients, ...clients].map((client, index) => (
               <article className="client-card" key={`${client.name}-${index}`}>
                 <div className="client-photo-frame">
-                  <img src={client.image} alt={client.name} loading="lazy" draggable="false" />
+                  <img
+                    src={client.image}
+                    alt={`${client.name} — ${client.role}`}
+                    loading="lazy"
+                    decoding="async"
+                    draggable="false"
+                  />
                 </div>
                 <div className="client-details">
                   <h3>{client.name}</h3>

@@ -7,7 +7,7 @@ export default function HowWeWork() {
     {
       number: "01",
       title: "Understand Your Brand",
-      desc: "We understand your spiritual brand, audience, goals and content needs before we begin.",
+      desc: "We understand your temple, trust, ashram or spiritual brand, its audience, goals and digital content needs before we begin.",
       tone: "orange",
       icon: (
         <svg viewBox="0 0 40 40" className="h-9 w-9" fill="none" aria-hidden="true">
@@ -20,7 +20,7 @@ export default function HowWeWork() {
     {
       number: "02",
       title: "Plan the Content",
-      desc: "We create a clear content strategy for reels, posts, campaigns, events and social media growth.",
+      desc: "We plan content for devotional reels, social media posts, campaigns, religious events and consistent audience growth.",
       tone: "pink",
       icon: (
         <svg viewBox="0 0 40 40" className="h-9 w-9" fill="none" aria-hidden="true">
@@ -33,7 +33,7 @@ export default function HowWeWork() {
     {
       number: "03",
       title: "Create & Edit",
-      desc: "Our team handles graphic design, video editing, thumbnails, creative posts and visual storytelling.",
+      desc: "Our team creates devotional video edits, graphic designs, YouTube thumbnails, creative posts and visual content for your brand.",
       tone: "purple",
       icon: (
         <svg viewBox="0 0 40 40" className="h-9 w-9" fill="none" aria-hidden="true">
@@ -45,7 +45,7 @@ export default function HowWeWork() {
     {
       number: "04",
       title: "Publish & Manage",
-      desc: "We manage social media, publish content consistently, optimize the presence and keep your brand active.",
+      desc: "We manage your social media accounts, publish content consistently and strengthen your digital presence across platforms.",
       tone: "teal",
       icon: (
         <svg viewBox="0 0 40 40" className="h-9 w-9" fill="none" aria-hidden="true">
@@ -57,7 +57,7 @@ export default function HowWeWork() {
     {
       number: "05",
       title: "Grow & Improve",
-      desc: "We track performance, study what works and continuously improve content, reach and engagement.",
+      desc: "We review content performance, understand what works and improve your reach, audience engagement and digital growth over time.",
       tone: "gold",
       icon: (
         <svg viewBox="0 0 40 40" className="h-9 w-9" fill="none" aria-hidden="true">
@@ -306,7 +306,7 @@ export default function HowWeWork() {
             How We Work
           </h2>
           <p className="mx-auto max-w-2xl text-sm leading-7 text-[#77716b] md:text-base">
-            A simple, creative and transparent process built for devotional &amp; spiritual brands.
+            Vaani 360 Media follows a clear process to help temples, trusts, ashrams and spiritual leaders build a stronger digital presence.
           </p>
         </div>
 
@@ -344,7 +344,7 @@ export default function HowWeWork() {
         {/* SERVICE STRIP */}
         <div className="process-service-strip mt-12 rounded-2xl px-5 py-4 text-center md:mt-16">
           <p className="text-xs font-semibold leading-6 tracking-wide text-[#80622c] md:text-sm">
-            Social Media Management <span className="px-1 text-orange-400">•</span> Video Editing <span className="px-1 text-orange-400">•</span> Graphic Design <span className="px-1 text-orange-400">•</span> Website Design <span className="px-1 text-orange-400"></span>  <span className="px-1 text-orange-400">•</span> Marketing &amp; Growth
+            Social Media Management <span className="px-1 text-orange-400">•</span> Video Editing <span className="px-1 text-orange-400">•</span> Graphic Design <span className="px-1 text-orange-400">•</span> Website Development &amp; Design <span className="px-1 text-orange-400">•</span> Marketing &amp; Growth
           </p>
         </div>
       </div>

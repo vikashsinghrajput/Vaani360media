@@ -172,8 +172,10 @@ export default function SocialMediaShowcase() {
   const youtubeData = platformData.youtube;
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-white via-orange-50/30 to-white py-16 sm:py-24 px-4 sm:px-6">
-
+    <section
+      className="relative overflow-hidden bg-gradient-to-b from-white via-orange-50/30 to-white py-16 sm:py-24 px-4 sm:px-6"
+      aria-label="Social media management portfolio and growth results"
+    >
       {/* Background */}
       <div className="absolute top-0 right-0 w-72 h-72 bg-orange-100/40 blur-[100px] rounded-full pointer-events-none" />
 
@@ -189,16 +191,17 @@ export default function SocialMediaShowcase() {
           </p>
 
           <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">
-            Our Work in{" "}
+            Social Media Management{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-amber-500">
-              Action.
+              Results.
             </span>
           </h2>
 
           <p className="text-gray-500 text-sm sm:text-base mt-4 max-w-xl mx-auto leading-relaxed">
-            We transform social media presence into professional
-            digital experiences through creative content and
-            strategic management.
+            Vaani 360 Media helps temples, spiritual organisations
+            and devotional brands grow their online presence through
+            professional Instagram management, YouTube content,
+            creative design and strategic social media marketing.
           </p>
 
         </div>
@@ -265,16 +268,18 @@ export default function SocialMediaShowcase() {
               <div className="min-w-0 bg-white p-1 sm:p-2 rounded-xl sm:rounded-2xl border border-gray-200 shadow-sm">
                 <img
                   src={instagramBefore}
-                  alt="Instagram Before Management"
+                  alt="Instagram account performance before social media management by Vaani 360 Media"
                   className="w-full h-auto rounded-xl object-contain"
+                  loading="lazy"
                 />
               </div>
             ) : (
               <div className="min-w-0 bg-white p-1 sm:p-2 rounded-xl sm:rounded-2xl border border-gray-200 shadow-sm">
                 <img
                   src={youtubeBefore}
-                  alt="YouTube Before Management"
+                  alt="YouTube channel performance before professional channel management"
                   className="w-full h-auto rounded-xl object-contain"
+                  loading="lazy"
                 />
               </div>
             )}
@@ -305,16 +310,18 @@ export default function SocialMediaShowcase() {
               <div className="min-w-0 bg-white p-1 sm:p-2 rounded-xl sm:rounded-2xl border border-orange-200 shadow-[0_10px_35px_rgba(249,115,22,0.08)]">
                 <img
                   src={instagramAfter}
-                  alt="Instagram After Management"
+                  alt="Instagram account growth after social media management by Vaani 360 Media"
                   className="w-full h-auto rounded-xl object-contain"
+                  loading="lazy"
                 />
               </div>
             ) : (
               <div className="min-w-0 bg-white p-1 sm:p-2 rounded-xl sm:rounded-2xl border border-orange-200 shadow-[0_10px_35px_rgba(249,115,22,0.08)]">
                 <img
                   src={youtubeAfter}
-                  alt="YouTube After Management"
+                  alt="YouTube channel growth after professional content and channel management"
                   className="w-full h-auto rounded-xl object-contain"
+                  loading="lazy"
                 />
               </div>
             )}
@@ -339,7 +346,7 @@ export default function SocialMediaShowcase() {
         </div>
 
         {/* Services */}
-        
+
         {/* CTA */}
 
       </div>

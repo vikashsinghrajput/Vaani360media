@@ -1,65 +1,13 @@
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import VideoEditing from "../../assets/WorkImage/VideoEditing.png";
 import GraphicDesign from "../../assets/WorkImage/Graphic Design.png";
 import WebsiteDesign from "../../assets/WorkImage/Website Design.png";
 import ProductPhotography from "../../assets/WorkImage/Product Photography.png";
 import MarketingGrowth from "../../assets/WorkImage/Marketing & Growth.png";
 
-const SEO_KEYWORDS = [
-  "Vaani 360 Media",
-  "devotional social media management",
-  "spiritual social media management",
-  "devotional video editing",
-  "spiritual video editing",
-  "Baba Ji video editing",
-  "devotional reels editing",
-  "spiritual reels",
-  "Bhakti video editing",
-  "religious content creation",
-  "Sanatan social media management",
-  "spiritual digital marketing",
-  "devotional content creation",
-  "YouTube devotional video editing",
-  "Instagram devotional content",
-  "spiritual branding",
-  "darbar promotion",
-  "devotional graphic design",
-  "spiritual website design",
-  "temple website development",
-  "trust website design",
-  "ashram website development",
-  "spiritual brand marketing",
-];
-
 export default function WhiteServicesUI() {
   const [activeCard, setActiveCard] = useState(null);
-
-  useEffect(() => {
-    const title =
-      "Spiritual Digital Services | Vaani 360 Media";
-
-    const description =
-      "Vaani 360 Media provides website development, website design, devotional and spiritual social media management, video editing, graphic design, product photography and digital marketing for temples, trusts, ashrams, spiritual leaders and devotional brands.";
-
-    document.title = title;
-
-    const setMeta = (name, content) => {
-      let meta = document.querySelector(`meta[name="${name}"]`);
-
-      if (!meta) {
-        meta = document.createElement("meta");
-        meta.setAttribute("name", name);
-        document.head.appendChild(meta);
-      }
-
-      meta.setAttribute("content", content);
-    };
-
-    setMeta("description", description);
-    setMeta("keywords", SEO_KEYWORDS.join(", "));
-    setMeta("robots", "index, follow");
-  }, []);
 
   const services = [
     {
@@ -95,7 +43,10 @@ export default function WhiteServicesUI() {
   ];
 
   return (
-    <section className="services-temple-section relative overflow-hidden py-16 md:py-20 px-5 md:px-8 mt-5">
+    <section
+      className="services-temple-section relative overflow-hidden py-16 md:py-20 px-5 md:px-8 mt-5"
+      aria-label="Digital marketing services for temples and spiritual organisations"
+    >
 
       <style>{`
         .services-temple-section {
@@ -338,20 +289,22 @@ export default function WhiteServicesUI() {
             <span className="w-16 h-[2px] bg-[#ed790d]" />
           </div>
 
-          <h1 className="temple-heading text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.08] tracking-tight">
+          <h2 className="temple-heading text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.08] tracking-tight">
             Divine Digital
             <br />
             <span className="temple-heading-highlight">
               Growth Solutions
             </span>
-          </h1>
+          </h2>
         </div>
 
         <div className="md:border-l-2 border-[#e9c49b] md:pl-9">
           <p className="text-[#40352e] text-base md:text-xl leading-relaxed max-w-2xl">
-            We help spiritual brands grow with devotion-driven design,
-            powerful content and soulful storytelling. From darbar promotions
-            to भक्त community growth, we deliver divine results.
+            Vaani 360 Media helps temples, trusts, ashrams and spiritual
+            leaders grow online with professional website development,
+            devotional video editing, graphic design, social media
+            management and digital marketing. From darbar promotions
+            to भक्त community growth, we deliver creative digital solutions.
           </p>
         </div>
 
@@ -396,9 +349,10 @@ export default function WhiteServicesUI() {
             <div className="relative flex items-center justify-center px-1 mt-2 overflow-hidden">
               <img
                 src={item.img}
-                alt={`${item.title} - Vaani 360 Media spiritual digital service`}
+                alt={`${item.title} services for temples, trusts and spiritual organisations by Vaani 360 Media`}
                 title={`${item.title} | Vaani 360 Media`}
                 className="temple-card-image"
+                loading="lazy"
               />
             </div>
 

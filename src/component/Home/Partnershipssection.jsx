@@ -18,7 +18,7 @@ const adServices = [
     label: "GOOGLE ADS",
     sub: "Search • Display • YouTube",
     description:
-      "Targeted Google campaigns that help temples, trusts and spiritual leaders reach people actively searching for their services.",
+      "Targeted Google Search, Display and YouTube ad campaigns that help temples, trusts, ashrams and spiritual leaders reach relevant audiences actively searching for their services and programmes.",
   },
   {
     name: "Meta Ads",
@@ -26,7 +26,7 @@ const adServices = [
     label: "META ADS",
     sub: "Facebook • Instagram",
     description:
-      "Creative-focused campaigns for temples, trusts and spiritual leaders, built to increase reach, engagement, qualified leads and conversions across Meta platforms.",
+      "Creative-led Facebook and Meta advertising campaigns for temples, trusts, ashrams and spiritual leaders, designed to build awareness, increase engagement and generate relevant enquiries and conversions.",
   },
   {
     name: "Instagram Advertising",
@@ -34,7 +34,7 @@ const adServices = [
     label: "INSTAGRAM ADS",
     sub: "Reels • Stories • Feed",
     description:
-      "High-impact campaigns for spiritual leaders, temples, trusts and devotional brands using the formats your audience already watches.",
+      "Instagram advertising for spiritual leaders, temples, trusts, ashrams and devotional brands, using Reels, Stories and Feed placements to connect with relevant audiences.",
   },
   {
     name: "Retargeting",
@@ -42,7 +42,7 @@ const adServices = [
     label: "RETARGETING",
     sub: "Reconnect • Convert",
     description:
-      "We reconnect with people who already interacted with your brand and bring interested audiences back into the journey.",
+      "We use retargeting campaigns to reconnect with people who have already visited your website or interacted with your content, helping interested audiences take the next step.",
   },
   {
     name: "Campaign Optimization",
@@ -50,7 +50,7 @@ const adServices = [
     label: "PERFORMANCE",
     sub: "Optimize • Scale • Grow",
     description:
-      "Continuous campaign optimization focused on stronger targeting, better creative performance and smarter ad spend.",
+      "We monitor and refine digital advertising campaigns through audience, targeting and creative reviews to improve campaign performance and make more effective use of ad spend.",
   },
 ];
 
@@ -194,9 +194,9 @@ export default function PartnershipsSection() {
             <span className="g2">Drives Growth</span>
           </h2>
           <p>
-            We run targeted Google and Meta ad campaigns for temples, trusts and spiritual leaders — designed to
-            increase reach, engagement, qualified leads and conversions while keeping campaigns optimized for
-            performance.
+            Vaani 360 Media provides performance marketing and paid advertising for temples, trusts, ashrams and
+            spiritual leaders. We create and manage Google Ads, Facebook Ads and Instagram campaigns to build
+            awareness, reach relevant audiences and generate meaningful enquiries.
           </p>
         </header>
 
